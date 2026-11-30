@@ -17,6 +17,17 @@
       <input id="city-input" type="text" value="Москва" placeholder="Введите город" autocomplete="off">
       <button class="button" type="submit">Узнать погоду</button>
     </form>
+    <form class="coordinates-search" id="coordinates-form">
+      <label>
+        <span>Широта</span>
+        <input id="latitude-input" type="number" min="-90" max="90" step="any" placeholder="55.75">
+      </label>
+      <label>
+        <span>Долгота</span>
+        <input id="longitude-input" type="number" min="-180" max="180" step="any" placeholder="37.62">
+      </label>
+      <button class="button button--secondary" type="submit">По координатам</button>
+    </form>
     <div class="status" id="status" role="alert"></div>
 
     <section class="dashboard">
