@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weatherly — погода рядом</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">Weather<span>ly</span></div>
+      <div class="tagline">точный прогноз без лишнего</div>
+    </header>
+
+    <form class="search" id="search-form">
+      <label class="visually-hidden" for="city-input">Город</label>
+      <input id="city-input" type="text" value="Москва" placeholder="Введите город" autocomplete="off">
+      <button class="button" type="submit">Узнать погоду</button>
+    </form>
+    <div class="status" id="status" role="alert"></div>
+
+    <section class="dashboard">
+      <article class="card current-weather">
+        <img class="current-weather__icon" id="current-icon" alt="">
+        <div class="place" id="place">Москва</div>
+        <div class="date" id="date"></div>
+        <div class="temperature" id="temperature">—°</div>
+        <div class="description" id="description">Введите город для прогноза</div>
+      </article>
+
+      <article class="card conditions">
+        <h2>Сейчас</h2>
+        <div class="metrics">
+          <div class="metric">
+            <img src="https://raw.githubusercontent.com/erikflowers/weather-icons/master/svg/wi-strong-wind.svg" alt="Ветер">
+            <small>Ветер</small>
+            <strong id="wind">—</strong>
+          </div>
+          <div class="metric">
+            <img src="https://raw.githubusercontent.com/erikflowers/weather-icons/master/svg/wi-humidity.svg" alt="Влажность">
+            <small>Влажность</small>
+            <strong id="humidity">—</strong>
+          </div>
+          <div class="metric">
+            <img src="https://raw.githubusercontent.com/erikflowers/weather-icons/master/svg/wi-thermometer.svg" alt="Температура">
+            <small>Ощущается</small>
+            <strong id="feels-like">—</strong>
+          </div>
+        </div>
+        <div class="coordinates" id="coordinates"></div>
+      </article>
+
+      <article class="card forecast">
+        <h2>Прогноз на 5 дней</h2>
+        <div class="forecast__days" id="forecast-days"></div>
+      </article>
+
+      <article class="card map-card">
+        <h2>Локация на карте</h2>
+        <div class="map-container">
+          <iframe id="map" title="Карта расположения" loading="lazy"></iframe>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
